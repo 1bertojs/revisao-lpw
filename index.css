@@ -1,0 +1,6 @@
+.titulo {
+    font-size: 50px;
+    position: relative;
+    color: #00aeffff;
+    left: calc(50% - 25px);
+}
